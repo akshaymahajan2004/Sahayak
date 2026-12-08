@@ -7,7 +7,7 @@ Sahayak eliminates bureaucratic jargon and complex eligibility matrices, empower
 
 ## 🌟 Key Features
 
-* **Instant Questionnaire Wizard:** Guided multi-step profile builder (Age, Income, Occupation, Category, Region).
+* **Instant Questionnaire Wizard:** Guided multi-step profile builder (Age, Income, Occupation, Category, Region and other document-related things, etc.).
 * **Deterministic Matching Engine:** High-performance rule-matching algorithm evaluating complex eligibility criteria against user profiles without complex overhead.
 * **Personalized Document Checklists:** Automatically generates a verification document checklist (Aadhaar, Income Certificates, Land Records) for each matching scheme before applying.
 * **Category Filtering:** Interactive filtering across Education, Agriculture, Healthcare, and Business schemes.
